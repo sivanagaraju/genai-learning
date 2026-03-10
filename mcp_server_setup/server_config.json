@@ -1,0 +1,10 @@
+{
+    "mcpServers": {
+        "research": {
+            "command": "python",
+            "args": [
+                "research_server.py"
+            ]
+        }
+    }
+}
